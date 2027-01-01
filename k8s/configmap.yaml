@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sentiment-config
+  namespace: sentiment
+data:
+  MODEL_VERSION: "v1"
+  MODELS_DIR: "/app/models"
+  FAULT_ERROR_RATE: "0"
+  FAULT_LATENCY_MS: "0"
+  POSTGRES_DB: "sentiment"
